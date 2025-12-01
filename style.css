@@ -1,0 +1,837 @@
+nav{
+    /* border: 1px solid green; */
+    /* max-width: 80vw; */
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 70px;
+        .logoimg{
+    width: 166px; 
+    height: 30px;
+    padding-top: 34px;}
+    
+
+    .bars{
+    display: none;
+    
+    } 
+    ul{
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        .firstli{
+            color:rgba(255, 120, 45, 1);
+            }
+        a{
+            text-decoration: none;
+            color: rgba(0, 0, 0, 1);
+        } 
+        li{
+            padding: 26px 20px;
+        }
+    }
+    button{
+        border: none;
+        background-color: white;
+        color: rgba(0, 0, 0, 1);
+        font-weight: 500px;
+        font-size: 18px;
+        line-height: 150%;
+        text-transform: capitalize;
+        padding: 34px 0px;
+    }
+    .buttonclass{
+        padding-left: 170px;
+        display: flex;
+        gap: 10px;
+    }
+    .imgborder{
+        img{
+        width:48px;
+        height: 48px; 
+        padding-top: 25px;
+        padding-left: 10px;
+        }
+    
+
+
+    }
+}
+.hero{
+    height: 80vh;
+    padding: 0px 70px;
+    background-image: url(/assets/img/herobg.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    position: relative;
+    .bg2{
+        position: absolute;
+        padding-left: 500px;
+        padding-top: 157px;
+        max-width: 700px;
+        min-height: 300px;
+    }
+    .bg3{
+        position: absolute;
+        padding-left: 65%;
+        
+        padding-top: 64px;
+        max-width: 330px;
+        min-height: 400px;
+        
+    }
+    h1{
+        padding-top: 157px;
+        font-size: 48px;
+        text-transform: capitalize;
+        color: rgba(0, 0, 0, 1);
+        width: 100%;
+        
+    }
+    p{
+        font-size: 18px;
+        line-height: 150%;
+        color: rgba(85, 85, 85, 1);
+        padding-bottom: 20px;
+        width: 100%;
+        
+    }
+    button{
+        width: 170px;
+        height: 50px;
+        padding: 10px 24px;
+        border: none;
+        border-radius: 24px;
+        color: rgba(255, 255, 255, 1);
+        background-color: rgba(255, 120, 45, 1);
+    }
+}
+.categories{
+    padding: 0px 70px;
+    .container1{
+        display: flex;
+        justify-content: space-between;
+
+        h1{
+        font-family: Exo;
+        font-size: 32px;
+        line-height: 120%;
+        text-transform: capitalize;
+        }
+        p{
+            color: rgba(85, 85, 85, 1);
+            font-family: Jost;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 150%;
+        }
+        .btn{
+            height: 48px;
+            width: 160px;
+            margin-top: 25px;
+            border: 2px solid Grey;
+            background-color: white;
+            opacity: 1;
+            border-radius: 24px;
+        }
+        
+    }
+    .container2{
+        display: flex;
+        flex-direction: column;
+        .box1{
+            
+            display: flex;
+            gap: 30px;
+            padding: 0px 98px;
+            margin-top: 50px;
+            justify-content: space-between;
+        
+        }
+        .box2{
+            display: flex;
+            gap: 30px;
+            padding: 0px 98px;
+            margin-top: 30px;
+            justify-content: space-between;
+        }
+        .card{
+            text-align: center;
+            width: 190px;
+            height: 150px;
+            padding-top: 50px;
+            border: 1px solid rgba(234, 234, 234, 1);
+            border-radius: 20px;
+        }
+        .btn2{
+            display: none;
+            height: 48px;
+            width: 160px;
+            margin-top: 25px;
+            border: 2px solid Grey;
+            background-color: white;
+            opacity: 1;
+            border-radius: 24px;
+        }
+    
+    }
+}
+.categories.Featuredcourses{
+    
+    padding: 0px 70px;
+    .container3{
+        display: flex;
+        justify-content: space-between;
+    
+        /* gap: 100px; */
+        
+    
+        .criditCard{
+            /* width: 385;
+            height: 474; */
+            min-height: 255px;
+            opacity: 1;
+            border: 1px solid rgba(234, 234, 234, 1);
+            border-radius: 20px;
+            
+        
+            
+        
+            .imgbuttonbox{
+                position: relative;
+                img{
+                    width: 100%
+                }
+                .bt{
+                    border: 1px solid rgba(255, 255, 255, 1);
+                    border: none;
+                    border-radius: 8px;
+                    background-color:rgba(0, 0, 0, 1);
+                    color: rgba(255, 255, 255, 1);
+                    position: absolute;
+                    top: 14px;
+                    left: 14px;
+                    width: 114px;
+                    height: 40px;
+                    
+                }
+            
+
+            }
+            .Determined{
+                padding-left: 20px;
+                p{
+                    font-family: Jost;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    line-height: 150%;
+                    vertical-align: middle;
+                    color:rgba(85, 85, 85, 1);
+                }
+                h3{
+                    font-family: Exo;
+                    font-size: 20px;
+                    line-height: 120%;
+                    text-transform: capitalize;
+                    width: 300px;
+                }
+            }
+            .weeks{
+                display: flex;
+                padding-left: 20px;
+                font-family: Jost;
+                font-weight: 400;
+                font-size: 16px;
+                vertical-align: middle;
+                color: rgba(85, 85, 85, 1);
+                gap:24px;
+                img{
+                    width: 16px;
+                    height: 16px;
+                    padding-top: 20px;
+                }
+            }
+            .line{
+                border: 1px solid rgba(234, 234, 234, 1);
+                border-bottom: none;
+                border-right: none;
+                border-left: none;
+                width: 300px;
+                
+            }
+            .price
+            {
+                display: flex;
+                justify-content: space-between;
+                padding-left: 20px;
+                font-family: Jost;
+                font-weight: 400;
+                font-size: 16px;
+                vertical-align: middle;
+                color: rgba(85, 85, 85, 1);
+                .pclass{
+                    color: rgba(157, 157, 157, 1);
+                    text-decoration:line-through;  
+                }
+                .free{
+                    color: rgba(85, 190, 36, 1);
+                    text-decoration: none;
+                    font-family: Jost;
+                    font-weight: 500;
+                    font-style: Medium;
+                    font-size: 18px;
+                    vertical-align: middle;
+                    text-transform: capitalize;
+                    padding-right:200px ;
+                    padding-top: 16px;
+
+                }
+            }
+
+        }
+        .btn2{
+            display: none;
+            height: 48px;
+            width: 160px;
+            margin-top: 25px;
+            border: 2px solid Grey;
+            background-color: white;
+            opacity: 1;
+            border-radius: 24px;
+        }
+    }
+}
+.LearnPress{
+    padding: 70px 70px;
+    height: 55vh;
+    .information{
+        background-image: url(/assets/img/learnPressBg.png);
+        background-repeat: no-repeat;
+        background-size: 100%;
+        width: 100%;
+        height: 100%;
+        padding-left: 40px;
+        padding-top: 54px;
+        padding-bottom: 54px;
+        p{
+            font-family: Exo;
+            font-weight: 600;
+            font-size: 16px;
+            line-height: 120%;
+            text-transform: capitalize;
+            color: rgba(85, 85, 85, 1);
+        }
+        h1{
+            font-family: Exo;
+            font-weight: 600;
+            font-size: 32px;
+            line-height: 120%;
+            text-transform: capitalize;
+        }
+        .paragraph{
+            width: 440px;
+        }
+        .ExplorerButton{
+            width: 170px;
+            height: 50px;
+            padding: 10px 24px;
+            border: none;
+            border-radius: 24px;
+            color: rgba(255, 255, 255, 1);
+            background-color: rgba(255, 120, 45, 1);
+        }
+    }  
+}
+.studentInfo{
+    padding: 0px 70px;
+.fund{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    .case{
+        width: 284px;
+        height: 161px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 20px;
+        background-color: rgba(245, 245, 245, 1);
+        gap: 0px;
+        h1{
+            font-family: Exo;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 32px;
+            line-height: 120%;
+            text-transform: capitalize;
+            color: rgba(255, 120, 45, 1);
+            width: 85px;
+            height: 38px;
+            padding-top: 40px;
+            text-align: center;
+            p{
+                font-family: Jost;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 18px;
+                line-height: 150%;
+                text-transform: capitalize;
+                color: Black;
+                width: 130px;
+                height: 22px;
+                margin-bottom: 40px;
+                text-align: center;
+
+            }
+
+        }
+    }
+
+
+}
+}
+.growyourskill{
+    display: flex;
+    gap: 125px;  
+    padding: 70px 70px; 
+    .imgclass{
+        background-image: url(/assets/img/skills.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        height: auto;
+        padding-left: 40px;
+        padding-top: 54px;
+        padding-bottom: 54px;
+    }
+    
+    h1{
+        
+        font-family: Exo;
+        font-size: 32px;
+        line-height: 120%;
+        text-transform: capitalize;
+    }
+    p{
+        font-family: Jost;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 150%;
+        color: rgba(85, 85, 85, 1);
+    }
+    ul{
+        list-style: none;
+        padding-left: 0px;
+        .liclass{
+            display: flex;
+            gap: 8px;
+        }
+        li{
+            font-family: Jost;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 18px;
+            line-height: 150%;
+            vertical-align: middle;
+
+        }
+    }
+    button{
+        width: 170px;
+        height: 50px;
+        padding: 10px 24px;
+        border: none;
+        border-radius: 24px;
+        color: rgba(255, 255, 255, 1);
+        background-color: rgba(255, 120, 45, 1);
+
+    }
+}
+.AcademyLMS{
+    padding: 70px 70px;
+    height: 55vh; 
+    .package{
+    background-image: url(/assets/img/background.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 100%;
+    height: 100%;
+    padding-left: 40px;
+    padding-top: 54px;
+    padding-bottom: 54px;
+    display: flex;
+    justify-content: space-between;
+    .LMS{
+        display: flex;
+        img{
+            width: 120px;
+            height: 120px;
+        }
+        h1{
+            font-family: Exo;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 20px;
+            line-height: 120%;
+            text-transform: capitalize;
+            color: rgba(0, 0, 0, 1);
+            padding-top: 45px;
+            padding-left: 32px;
+        }
+        
+        
+    }
+    .buttons{
+        padding-top: 45px;
+        .bt1{
+            width: 156px;
+            height: 48px;
+            border: 2px solid rgba(255, 120, 45, 1);
+            border-radius: 24px;
+            padding-top: 10px;
+            padding-right: 24px;
+            padding-bottom: 10px;
+            padding-left: 24px;
+            color: rgba(255, 120, 45, 1);
+            background-color:rgba(0, 0, 0, 0.01);
+        
+        }
+        .bt2{
+            width: 219;
+            height: 48;
+            gap: 10px;
+            border-radius: 24px;
+            padding-top: 10px;
+            padding-right: 24px;
+            padding-bottom: 10px;
+            padding-left: 24px;
+            background-color: rgba(255, 120, 45, 1);
+            color: white;
+            border: none;
+
+        }
+    }
+}
+}
+.comunication{
+    background-color: rgba(245, 245, 245, 1);
+    border-top: 1px solid #ddd;
+    .footerContainer{
+        max-width: 1100px;
+        margin: auto;
+        display: flex;
+        padding-top:50px ;
+        padding-right: 70px;
+        padding-left: 70px;
+        gap: 30px;
+        a{
+            text-decoration: none;
+            color:  rgba(85, 85, 85, 1);
+        }
+        .logoFooter{
+            padding-top: 10px;
+            p{
+        width: 300px;
+        height: 69px;
+        font-family: Jost;
+        font-size: 18px;
+        line-height: 150%;
+        color: rgba(85, 85, 85, 1);
+            }
+        }
+    .help{
+        
+        h2{
+            font-family: Exo;
+            font-size: 20px;
+            line-height: 120%;
+            text-transform: capitalize;
+            width: 102px;
+            height: 24px;
+        }
+        
+        div{
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            list-style: none;
+            color: rgba(85, 85, 85, 1);   
+        }  
+    }
+    .PROGRAMS{
+        h2{
+            font-family: Exo;
+            font-size: 20px;
+            line-height: 120%;
+            text-transform: capitalize;
+            width: 102px;
+            height: 24px;
+        }
+        
+        div{
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            list-style: none;
+            color: rgba(85, 85, 85, 1);   
+        }
+    }
+    .CONTACT{
+        gap: 32px;
+        h2{
+            font-family: Exo;
+            font-size: 20px;
+            line-height: 120%;
+            text-transform: capitalize;
+            width: 102px;
+            height: 24px;
+        }
+
+        p{
+            width: 300px;
+            height: 54px;
+            font-family: Jost;
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 150%;
+            color: rgba(85, 85, 85, 1);
+        }
+    }
+
+}
+.lastParaghraph{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgba(85, 85, 85, 1);
+}
+}
+
+
+@media screen and (max-width : 992px) {
+    nav{
+        padding: 0 20px;
+        ul , .buttonclass{
+            display: none;
+        }
+        .bars{
+            display: block;
+        }
+    }
+    .hero{
+        height: 100%;
+        width: 100%;
+        padding: 0px 1px;
+        background-image: url(/assets/img/herobgmobile.png);
+        .bg2{
+        display: none;
+        }
+        .bg3{
+            display: none;  
+        }
+        h1{
+            padding-top: 0px;
+            text-align: center;
+        }
+        p{
+            text-align: center; 
+        }
+        button{
+            margin-left: 35% ;
+        }
+    }
+    .categories{
+        height: 100%;
+        width: 100%;
+        padding: 0px 1px;
+        
+        
+        .container1{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    
+
+            .info{
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+            h1{
+                width: 100%;
+                margin: 5px;
+                text-align: center;
+            }
+            p{
+                width: 100%;
+                margin: 5px;
+                text-align: center;   
+            }
+            .btn{
+                
+                display:none;
+            }
+            
+        }
+        .container2{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            .box1{
+                padding: 0px 60px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+            .box2{
+                padding: 0px 60px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+    
+            .btn2{
+
+                display: block;
+            }
+        }
+    }
+    .categories.Featuredcourses{
+        height: 100%;
+        width: 100%;
+        padding: 0px 1px;  
+        .container1{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+            .info{
+                width: 100%;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+            h1{
+                width: 100%;
+                margin: 5px;
+                text-align: center;
+            }
+            p{
+                width: 100%;
+                margin: 5px;
+                text-align: center;   
+            }
+            .btn{
+                
+                display:none;
+            }
+    }
+    .container3{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        .btn2{
+
+            display: block;
+        }
+    }
+}
+.LearnPress{
+    padding: 0px;
+    .information{
+        height: 100%;
+        width: 100%;
+        padding: 2px 1px;
+        background-image: url(/assets/img/learnPressBg2.png); 
+        background-size: 100%;
+        h1{
+            padding-top: 0px;
+            text-align: center;
+        }
+        p{
+            text-align: center; 
+        }
+        button{
+            margin-left: 35% ;
+        }
+    }
+}
+.studentInfo{
+    height: 100%;
+    width: 100%;
+    padding: 0px 1px; 
+    .fund{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding-top: 70px;
+    }
+}
+.growyourskill{
+    padding-top: 70px;
+    gap: 0px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    .imgclass{
+        height: 40vh;
+        /* width: 90vw; */
+        /* width: 100%; */
+        padding: 24px 8px 70px 8px;
+        background-image: url(/assets/img/skills.png); 
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        
+    }
+}
+.AcademyLMS{
+    padding: 0px;
+    .package{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        width: 100%;
+        padding: 2px 1px;
+        background-image: url(/assets/img/background2.png); 
+        background-size: 100%; 
+        .LMS{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;  
+        }
+        .buttons{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+    }
+}
+.comunication{
+    padding: 20px;
+    .footerContainer{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+    }
+}
+}
